@@ -414,3 +414,65 @@ body.dark #contact textarea {
     }
 
 }
+
+/* Sandy Clothing Store Styling */
+
+.audio-section,
+.video-section,
+.youtube-section,
+.map-section {
+    text-align: center;
+    padding: 30px;
+    margin: 20px;
+}
+
+.offer-banner {
+    font-weight: bold;
+    font-size: 18px;
+}
+/* Audio and Video Sections */
+.audio-section,
+.video-section,
+.youtube-section,
+.map-section,
+.music-section,
+.interaction-section {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px auto;
+}
+
+/* Buttons */
+button {
+    background-color: #881337;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #be185d;
+}
+
+/* Media */
+video,
+iframe {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Social Icons */
+.social-icons {
+    text-align: center;
+    font-size: 25px;
+    padding: 20px;
+}
+
+.social-icons i {
+    margin: 10px;
+    color: #881337;
+}

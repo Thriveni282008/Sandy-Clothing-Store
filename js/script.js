@@ -197,3 +197,57 @@ externalLinks.forEach(function(link) {
         }
     });
 });
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("Sandy Clothing Store Loaded Successfully!");
+
+    const welcomeBtn = document.getElementById("welcomeBtn");
+
+    if (welcomeBtn) {
+        welcomeBtn.addEventListener("click", function () {
+            alert("Thank you for visiting Sandy Clothing Store!");
+        });
+    }
+
+});
+// Alert message
+document.getElementById("welcomeBtn").addEventListener("click", function () {
+    alert("Welcome to Sandy Clothing Store!");
+});
+
+// Confirm message
+document.getElementById("offerBtn").addEventListener("click", function () {
+    let answer = confirm("Would you like to explore our fashion offers?");
+
+    if (answer) {
+        alert("Enjoy exploring our collection!");
+    }
+});
+
+// Prompt with validation
+document.getElementById("styleBtn").addEventListener("click", function () {
+    let style = prompt("Enter your favourite clothing style:");
+
+    if (style && style.trim() !== "") {
+        document.getElementById("styleMessage").textContent =
+            "Great! You like " + style.trim() + " style.";
+    } else {
+        alert("Please enter a valid style.");
+    }
+});
+const music = document.getElementById("backgroundMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+if (music && musicBtn) {
+    musicBtn.addEventListener("click", function () {
+        if (music.paused) {
+            music.play();
+            musicBtn.textContent = "Pause Music";
+        } else {
+            music.pause();
+            musicBtn.textContent = "Play Music";
+        }
+    });
+}
+

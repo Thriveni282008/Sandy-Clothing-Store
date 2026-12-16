@@ -5,10 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sandy Clothing Store</title>
-
 <link rel="icon" href="images/favicon.svg">
 
 <link rel="stylesheet" href="css/style.css">
+
+<style>
+    .offer-banner {
+        background-color: #F9A8D4;
+        color: #881337;
+        padding: 12px;
+        text-align: center;
+        border-radius: 8px;
+    }
+</style>
+
 </head>
 <body>
     
@@ -29,10 +39,19 @@
     </nav>
 </header>
 
-    
+<div class="offer-banner">
+    Special Fashion Collection Available Now!
+</div>
+
+<button onclick="alert('Welcome to Sandy Clothing Store!')">
+    Welcome
+</button>
+
 <section id="home">
 
-    <h1>Welcome to Sandy Clothing Store</h1>
+   <h1 style="color: #881337; text-align: center;">
+    Sandy Clothing Store
+</h1>
 
     <p>Your Style, Your Identity.</p>
 
@@ -225,5 +244,107 @@
 
 </footer>
 <script src="js/script.js" defer></script>
+
+<!-- Audio Section -->
+<section class="audio-section">
+    <h2>Our Fashion Music</h2>
+    <p>Enjoy the Sandy Clothing Store experience!</p>
+
+    <audio controls>
+        <source src="audio/store-music.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</section>
+
+<!-- Video Section -->
+<section class="video-section">
+    <h2>Our Fashion Collection</h2>
+    <p>Explore the latest fashion trends at Sandy Clothing Store.</p>
+
+    <video controls width="500" poster="images/video-poster.jpg">
+        <source src="videos/fashion.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</section>
+
+<section class="youtube-section">
+    <h2>Explore Our Latest Fashion Trends</h2>
+    <p>Discover the latest styles at Sandy Clothing Store.</p>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/bX8Ufv0MqTw"
+        title="Paris Fashion Week Spring 2026"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- Google Maps Section -->
+<section class="map-section">
+    <h2>Visit Sandy Clothing Store</h2>
+    <p>Find us and explore our fashion collection!</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Vijayawada&output=embed"
+        width="560"
+        height="350"
+        title="Sandy Clothing Store Location"
+        loading="lazy">
+    </iframe>
+</section>
+
+<script>
+    function showOffer() {
+        alert("Special Fashion Offers are waiting for you!");
+    }
+</script>
+
+<button onclick="showOffer()">View Offers</button>
+<!-- JavaScript Popup Section -->
+<section class="popup-section">
+    <h2>Explore Sandy Clothing Store</h2>
+
+    <button id="welcomeBtn">Welcome</button>
+    <button id="offerBtn">View Offers</button>
+    <button id="styleBtn">Choose Your Style</button>
+
+    <p id="styleMessage"></p>
+</section>
+<!-- JavaScript Dialog Buttons -->
+<section class="interaction-section">
+
+
+    <button onclick="confirm('Do you want to explore our latest collection?')">
+        Explore Collection
+    </button>
+
+    <button onclick="askName()">
+        Enter Your Name
+    </button>
+</section>
+
+<script>
+    function askName() {
+        let name = prompt("Please enter your name:");
+
+        if (name && name.trim() !== "") {
+            alert("Welcome " + name + "!");
+        } else {
+            alert("Please enter a valid name.");
+        }
+    }
+</script>
+<!-- Background Music -->
+<section class="music-section">
+    <h2>Enjoy Our Fashion Store Music</h2>
+
+    <audio id="backgroundMusic" loop>
+        <source src="audio/store-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn">Play Music</button>
+</section>
 </body>
 </html>
