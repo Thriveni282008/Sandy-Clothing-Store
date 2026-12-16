@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandy Clothing Store</title>
+
+<link rel="icon" href="images/favicon.svg">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+<header>
+    <main>
+    <nav>
+        <h2>Sandy Store</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <p id="cart">Cart (0)</p>
+        <button id="theme-toggle">Dark Mode</button>
+    </nav>
+</header>
+
+    
+<section id="home">
+
+    <h1>Welcome to Sandy Clothing Store</h1>
+
+    <p>Your Style, Your Identity.</p>
+
+    <p id="greeting">Discover Your Perfect Style!</p>
+
+    <img src="images/clothing.jpg"
+         alt="Beautiful clothing collection"
+         width="300">
+
+    <br>
+
+    <a href="#collections">
+        <button>Shop Now</button>
+    </a>
+
+</section>
+
+    
+<section id="collections">
+
+    <h2>Our Collections</h2>
+
+    <h3>Ethnic Wear</h3>
+    <p>Discover beautiful sarees, kurtis and traditional outfits.</p>
+
+    <img src="images/saree.jpg" alt="Saree collection" width="200">
+
+    <h3>Western Wear</h3>
+    <p>Explore trendy tops, jeans and stylish dresses.</p>
+
+    <img src="images/western.jpg" alt="Western wear collection" width="200">
+
+</section>
+
+<section id="about">
+
+    <h2>About Our Store</h2>
+
+    <p>
+        Sandy Clothing Store offers beautiful and trendy
+        outfits for every occasion. Our aim is to provide
+        quality clothing at affordable prices.
+    </p>
+
+    <h3>Why Choose Us?</h3>
+
+    <ul>
+        <li>Affordable Prices</li>
+        <li>Quality Products</li>
+        <li>Latest Fashion Trends</li>
+        <li>Customer Satisfaction</li>
+    </ul>
+
+    <h3>How It Works</h3>
+
+    <ol>
+        <li>Choose Your Favourite Dress</li>
+        <li>Place Your Order</li>
+        <li>Get Your Delivery</li>
+    </ol>
+
+</section>
+
+<!-- Products Section -->
+
+<section id="products">
+
+    <h2>Our Products</h2>
+
+    <div id="product-list">
+        
+    </div>
+
+   <p id="message"></p>
+
+</section>
+<!-- Find Us Section -->
+
+<section id="findus">
+
+    <h2>Find Us</h2>
+
+    <p>Visit Sandy Clothing Store and explore our latest collections!</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Vijayawada,+Andhra+Pradesh&output=embed"
+        width="600"
+        height="400"
+        allowfullscreen
+        loading="lazy"
+        title="Sandy Clothing Store Location">
+    </iframe>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Have any questions? Send us an enquiry!</p>
+
+    <form id="contact-form">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="message-box">Message:</label>
+        <textarea id="message-box" placeholder="Enter your message"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p>
+        Email:
+        <a href="mailto:sandystore@gmail.com">Contact via Email</a>
+    </p>
+
+    <p>
+        Follow us:
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+        |
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        |
+        <a href="https://github.com/" target="_blank">GitHub</a>
+    </p>
+
+    <p id="form-message"></p>
+
+</section>
+
+<!-- Pricing Section -->
+
+<section id="pricing">
+
+    <h2>Our Price List</h2>
+
+    <table border="1">
+
+        <caption>Sandy Clothing Store Prices</caption>
+
+        <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Saree</td>
+            <td>Ethnic Wear</td>
+            <td>₹1499</td>
+        </tr>
+
+        <tr>
+            <td>Kurti</td>
+            <td>Ethnic Wear</td>
+            <td>₹799</td>
+        </tr>
+
+        <tr>
+            <td>Western Wear</td>
+            <td>Western Wear</td>
+            <td>₹999</td>
+        </tr>
+
+    </table>
+
+</section>
+
+    <h2>Shop With Us</h2>
+    <button>Explore Collection</button>
+    <!-- Back to Top Button -->
+
+<button id="back-to-top">Back to Top</button>
+</body>
+</main>
+        
+<footer>
+
+    <p>© <span id="year"></span> Sandy Clothing Store. All Rights Reserved.</p>
+
+    <p>Your Style, Your Identity.</p>
+
+    <a href="#home">Back to Top</a>
+
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
